@@ -1,0 +1,19 @@
+{
+  "name": "vault",
+  "version": "1.0.0",
+  "description": "Auth0 SPA demo with a protected Netlify Function",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "npx netlify-cli dev",
+    "start": "npm run dev"
+  },
+  "keywords": [],
+  "author": "Harold Sikkema",
+  "type": "module",
+  "dependencies": {
+    "jose": "^6.2.19"
+  }
+}
